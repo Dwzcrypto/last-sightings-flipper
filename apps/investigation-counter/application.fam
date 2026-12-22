@@ -1,0 +1,12 @@
+App(
+    appid="investigation_counter",
+    name="Investigation Counter",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="investigation_counter_app",
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_author="The Last Sightings",
+    fap_description="A tally counter for ghost hunts: KNOCKS, VOICES, SHADOWS and COLD SPOTS. Left/Right switches category, Up +1, Down -1, OK resets the current category. Totals along the bottom.",
+    fap_version="1.0",
+    fap_icon="icon.png",
+)

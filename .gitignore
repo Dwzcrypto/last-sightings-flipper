@@ -1,0 +1,7 @@
+# Build artifacts (prebuilt .fap downloads in apps/*/dist/ stay tracked)
+*.elf
+*.o
+*.d
+.ufbt/
+__pycache__/
+.DS_Store

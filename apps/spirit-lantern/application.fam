@@ -1,0 +1,12 @@
+App(
+    appid="spirit_lantern",
+    name="Spirit Lantern",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="spirit_lantern_app",
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_author="The Last Sightings",
+    fap_description="A full-screen investigation lantern for paranormal work: Steady light, warm Candle Flicker, adjustable Strobe, and an automatic SOS Morse loop. Left/Right switches modes, Up/Down adjusts brightness or rate, OK pauses Strobe/SOS.",
+    fap_version="1.0",
+    fap_icon="icon.png",
+)

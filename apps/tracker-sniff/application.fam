@@ -1,0 +1,12 @@
+App(
+    appid="tracker_sniff",
+    name="Tracker Sniff",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="tracker_sniff_app",
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_author="The Last Sightings",
+    fap_description="Honest BLE tracker detector: explains why advertisement scanning is not exposed to apps on official firmware 1.5.1, monitors the Flipper's own BLE phone-link state/RSSI, and includes a field guide to how tracker detection really works.",
+    fap_version="1.0",
+    fap_icon="icon.png",
+)

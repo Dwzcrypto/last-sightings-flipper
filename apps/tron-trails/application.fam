@@ -1,0 +1,12 @@
+App(
+    appid="tron_trails",
+    name="Tron Trails",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="tron_trails_app",
+    stack_size=4 * 1024,
+    fap_category="Games",
+    fap_author="The Last Sightings",
+    fap_description="Light-trail cycle duel on the Flipper screen: steer with Left/Right, outlive the CPU cycle, first to 3 rounds takes the match.",
+    fap_version="0.1",
+    fap_icon="icon.png",
+)

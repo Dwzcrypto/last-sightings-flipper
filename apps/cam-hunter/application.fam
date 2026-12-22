@@ -1,0 +1,12 @@
+App(
+    appid="cam_hunter",
+    name="Cam Hunter",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="cam_hunter_app",
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_author="The Last Sightings",
+    fap_description="Defensive hidden-camera/RF-bug scanner: sweeps sub-GHz bands for persistent transmitting carriers and tracks them with a proximity meter. Receive only, never transmits. Cannot see WiFi, wired, or record-only cameras.",
+    fap_version="1.0",
+    fap_icon="icon.png",
+)

@@ -1,0 +1,12 @@
+App(
+    appid="demon_maze",
+    name="Demon Maze",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="demon_maze_app",
+    stack_size=4 * 1024,
+    fap_category="Games",
+    fap_author="The Last Sightings",
+    fap_description="A demonic Pac-Man-style maze game. Play a little demon devouring souls in a maze while four cultist exorcists hunt you. Grab a power orb and the hunt flips - eat the exorcists for 200/400/800/1600. Three lives, rising speed every level.",
+    fap_version="0.1",
+    fap_icon="icon.png",
+)

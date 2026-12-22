@@ -1,0 +1,12 @@
+App(
+    appid="crypt_synth",
+    name="Crypt Synth",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="crypt_synth_app",
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_author="The Last Sightings",
+    fap_description="Chiptune toy for the Flipper speaker: a playable 2-octave keyboard strip plus three built-in dark minor-key arpeggio loops (Graveyard Arp, Crypt Bass, Hollow Bells).",
+    fap_version="1.0",
+    fap_icon="icon.png",
+)

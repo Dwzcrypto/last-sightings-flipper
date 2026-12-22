@@ -1,0 +1,12 @@
+App(
+    appid="ir_scout",
+    name="IR Scout",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="ir_scout_app",
+    stack_size=8 * 1024,
+    fap_category="Tools",
+    fap_author="The Last Sightings",
+    fap_description="IR scanner and universal remote: learn and decode signals from any remote (protocol/address/command), save and re-send them, plus a built-in universal TV remote for Samsung, LG, Sony, Vizio and TCL/Roku.",
+    fap_version="1.0",
+    fap_icon="icon.png",
+)

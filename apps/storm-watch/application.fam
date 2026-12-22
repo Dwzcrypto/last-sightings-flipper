@@ -1,0 +1,12 @@
+App(
+    appid="storm_watch",
+    name="Storm Watch",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="storm_watch_app",
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_author="The Last Sightings",
+    fap_description="433.92 MHz weather-station listener (receive only): decodes Fine Offset WH2/WH2A/WH5, Nexus-TH and LaCrosse TX sensors with its own decoders, plus an RF burst monitor for everything else. Internal or external CC1101 antenna.",
+    fap_version="1.0",
+    fap_icon="icon.png",
+)

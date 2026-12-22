@@ -1,0 +1,12 @@
+App(
+    appid="signal_scope",
+    name="Signal Scope",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="signal_scope_app",
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_author="The Last Sightings",
+    fap_description="Receive-only Sub-GHz RSSI analyzer: live signal-strength readout and bar graph on 315/433.92/868/915 MHz, internal or external CC1101 antenna. Never transmits.",
+    fap_version="1.0",
+    fap_icon="icon.png",
+)

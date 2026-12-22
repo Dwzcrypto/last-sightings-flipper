@@ -1,0 +1,12 @@
+App(
+    appid="trail_runner",
+    name="Trail Runner",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="trail_runner_app",
+    stack_size=4 * 1024,
+    fap_category="Games",
+    fap_author="The Last Sightings",
+    fap_description="Endless graveyard trail runner: a skeleton hound sprints the haunted trail. UP jumps gravestones and logs, DOWN ducks branches and bats. Input arrives via the input-events pubsub and dispatcher custom events only - no custom view input hook.",
+    fap_version="0.1",
+    fap_icon="icon.png",
+)

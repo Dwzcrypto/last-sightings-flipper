@@ -1,0 +1,12 @@
+App(
+    appid="tag_reader",
+    name="Tag Reader",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="tag_reader_app",
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_author="The Last Sightings",
+    fap_description="NFC reader/writer for standard tags: reads NTAG/Ultralight and ISO14443-A tags (UID, ATQA, SAK, NDEF text/URL), saves tag info to SD, and writes preset NDEF records to blank Type 2 tags.",
+    fap_version="1.0",
+    fap_icon="icon.png",
+)

@@ -1,0 +1,12 @@
+App(
+    appid="the_oracle",
+    name="The Oracle",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="the_oracle_app",
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_author="The Last Sightings",
+    fap_description="A paranormal Magic 8-Ball. Think of a question, press OK, the fog swirls, and one of 16 ghostly answers appears. OK asks again.",
+    fap_version="1.0",
+    fap_icon="icon.png",
+)

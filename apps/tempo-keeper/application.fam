@@ -1,0 +1,12 @@
+App(
+    appid="tempo_keeper",
+    name="Tempo Keeper",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="tempo_keeper_app",
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_author="The Last Sightings",
+    fap_description="A musician's metronome: BPM 40-208, Up/Down +-1, Left/Right +-10, screen flashes on every beat with a full-screen flash on the downbeat. OK starts and stops.",
+    fap_version="1.0",
+    fap_icon="icon.png",
+)

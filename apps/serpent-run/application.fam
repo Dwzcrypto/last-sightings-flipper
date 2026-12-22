@@ -1,0 +1,12 @@
+App(
+    appid="serpent_run",
+    name="Serpent Run",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="serpent_run_app",
+    stack_size=4 * 1024,
+    fap_category="Games",
+    fap_author="The Last Sightings",
+    fap_description="Classic snake in a haunted graveyard. A serpent eats souls, grows longer and faster with every one. The tombstone walls kill and so does biting your own tail. Score and session high score, 3-second countdown start.",
+    fap_version="1.0",
+    fap_icon="icon.png",
+)
